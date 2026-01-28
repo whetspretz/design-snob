@@ -2,8 +2,9 @@
 
 AI-powered design critique tool that analyzes websites and code for design issues.
 
-## Features
+<img width="764" height="448" alt="snob_img" src="https://github.com/user-attachments/assets/f3a913f7-8ab0-499f-af91-1b996af0e1e0" />
 
+## Features
 - **URL Analysis** — Paste any URL to get a screenshot and detailed design critique
 - **Code Analysis** — Upload a folder of frontend code for design review
 - **Expert Panel** — AI evaluates designs from multiple perspectives (typography, color, layout, accessibility)
